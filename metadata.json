@@ -1,0 +1,6 @@
+{
+  "name": "TELC B2 Prüfungshelfer",
+  "description": "Comprehensive interactive German TELC B2 preparation companion with AI essay corrector, mock speaking simulator, flashcard trainer, B2 Redemittel, and common exam errors.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
